@@ -1,0 +1,6 @@
+{
+  "name": "VideoGen Easy",
+  "description": "Een simpele en intuïtieve app waarmee gebruikers video's kunnen genereren op basis van foto's, video's of tekst.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
